@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Survey Form</title>
+  </head>
+  <body>
+    <h1 id="title">CodeYGen Survey Form</h1>
+    <p id="description"> 
+      A short survey conducted for getting the current technical knowledge of student
+    </p>
+    <br>
+    <form id="survey-form">
+      <label id="name-label" for="name"> Name
+      </label>
+      <input id="name" type="text" name="name" placeholder="Enter your name" required>
+      <br>
+      <label id="email-label" for="email">Email
+      </label>
+      <input id="email" type="email" placeholder = "Enter your email" required>
+      <br>
+      <label id="number-label" for="number">Age (within range)
+        </label>
+      <input id="number" type="number" min="15" max="65" placeholder="Age">
+      <br><br>
+      <label for="dropdown">Select your respective Branch
+        </label> 
+        <br>
+      <select id="dropdown">
+        <option value="">Choose your Branch Name
+        </option>
+        <option value="bce">Computer Science (Core)
+        </option>
+        <option value="bai">Artificial Intelligence & Machine Learning
+          </option>
+          <option value="bds">Data Science
+            </option>
+          <option value="bcs">Cyber Security
+            </option>
+            </select>
+            <br><br>
+            <p>Role</p>
+            <input type="radio" name="role" value="president"> President
+            <input type="radio" name="role" value="secretary"> Secretary
+            <input type="radio" name="role" value="member"> Member
+            <br><br>
+            <p>What is your aspiring role in this club</p>
+            <input type="checkbox"name="future-role"
+            value="President">President
+            <input type="checkbox"name="future-role"
+            value="Secretary">Secretary
+            <input type="checkbox"name="future-role"
+            value="Department-Lead">Department Lead
+            <input type="checkbox"name="future-role"
+            value="Retirement">Early Retirement
+            <input type="checkbox"name="future-role"
+            value="Satisfied">Satisfied bhai
+            <br><br>
+            <label for="textarea" id="feedback">
+              Don't be shy, the keyboard won't judge<br>
+               </label>
+              <textarea name="feedback" rows="2" cols="50">Feel free to give your feedback
+              </textarea>
+              <br><br>
+              <button id="submit" type="submit">Submit
+                </button>
+      </form>
+  </body>
+</html>
